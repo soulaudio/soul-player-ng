@@ -38,7 +38,7 @@ sha2 = "0.10"
 soul-player-backend = { path = "../soul-player-backend" }
 thiserror = "2"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync"] }
-toml = "0.8"
+toml = "1.2"
 tracing = "0.1"
 
 [dev-dependencies]
